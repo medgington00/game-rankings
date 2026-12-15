@@ -1,0 +1,193 @@
+RESOLVED (verify matches)
+Spelunky  <-  Spelunky
+PVZ Garden Warfare  <-  Plants vs. Zombies: Garden Warfare
+COD Advanced Warfare  <-  Call of Duty: Advanced Warfare
+COD BO3  <-  Call of Duty: Black Ops III
+Gotham City Imposters  <-  Gotham City Impostors
+Forza Horizon  <-  Forza Horizon
+Kinect Sports  <-  Kinect Sports
+Kinect Adventures  <-  Kinect Adventures!
+Goat Simulator  <-  Goat Simulator
+Worms  <-  Worms (series)
+Battleblock Theater  <-  BattleBlock Theater
+Castle Crashers  <-  Castle Crashers
+Motorcross Madness  <-  Motocross Madness (2013 video game)
+MLB the Show  <-  MLB: The Show
+Doritos Crash Course  <-  Doritos Crash Course
+Peggle  <-  Peggle
+Speed runners  <-  SpeedRunners
+Super amazing wagon adventure  <-  Super Amazing Wagon Adventure
+Monaco  <-  Monaco: What's Yours Is Mine
+Counter Strike  <-  Counter-Strike: Global Offensive
+Raft  <-  Raft (video game)
+Stardew Valley  <-  Stardew Valley
+Terraria  <-  Terraria
+Valheim  <-  Valheim
+Factorio  <-  Factorio
+Ark Survival  <-  Ark: Survival Evolved
+Cities Skylines  <-  Cities: Skylines
+Cities Skylines II  <-  Cities: Skylines II
+Deep Rock Galactic  <-  Deep Rock Galactic
+Don't Starve Together  <-  Don't Starve
+The Escapists  <-  The Escapists
+Gang Beasts  <-  Gang Beasts
+Garry's Mod  <-  Garry's Mod
+Golf With Your Friends  <-  Golf With Your Friends
+Rocket League  <-  Rocket League
+Payday 2  <-  Payday 2
+Lethal Company  <-  Lethal Company
+PEAK  <-  Peak (video game)
+Pit People  <-  Pit People
+PlateUp!  <-  PlateUp!
+Portal 2  <-  Portal 2
+Risk of Rain 2  <-  Risk of Rain 2
+Rogue Heroes Ruins of Tasos  <-  Rogue Heroes: Ruins of Tasos
+Sea of Thieves  <-  Sea of Thieves
+Splitgate  <-  Splitgate
+Starbound  <-  Starbound
+Streets of Rogue  <-  Streets of Rogue
+Super Animal Royale  <-  Super Animal Royale
+Timberbone  <-  Timberborn
+Rainbow Six Siege  <-  Tom Clancy's Rainbow Six Siege
+Unrailed  <-  Unrailed!
+Quiplash/Jackbox  <-  Jackbox Games
+Vintage Story  <-  Vintage Story
+GTA 5  <-  Grand Theft Auto V
+Balatro  <-  Balatro
+It Takes Two  <-  It Takes Two (video game)
+Pal World  <-  Palworld
+Battlefront  <-  Star Wars Battlefront (2015 video game)
+Town of Salem  <-  Town of Salem
+slither.io  <-  Slither.io
+Gartic Phone  <-  Telephone game
+Sports  <-  Wii Sports
+Mario Kart  <-  Mario Kart Wii
+Mario Party  <-  Mario Party 8
+Super Smash  <-  Super Smash Bros. Brawl
+Sports Resort  <-  Wii Sports Resort
+Fit  <-  Wii Fit
+Just Dance  <-  Just Dance (video game)
+Play  <-  Wii Play
+Lego Star Wars  <-  Lego Star Wars: The Complete Saga
+Lego Star Wars Sequels  <-  Lego Star Wars III: The Clone Wars
+Lego Indiana Jones  <-  Lego Indiana Jones: The Original Adventures
+Overcooked  <-  Overcooked
+Among us  <-  Among Us
+Zombie Tsunami  <-  Zombie Tsunami
+Clash Royale  <-  Clash Royale
+Clash of Clans  <-  Clash of Clans
+Boom Beach  <-  Boom Beach
+Flappy Bird  <-  Flappy Bird
+BTD  <-  Bloons TD 6
+Madden Mobile  <-  Madden NFL Mobile
+Game Pigeon  <-  GamePigeon
+
+FALLBACK (generated title card)
+Avatar Drop
+Avatar Warfare
+ApocZ
+Castle Miner Z
+Total Miner Forge
+Hidden in Plain Sight
+Minecraft
+PVZ
+NBA 2K
+Madden
+Murder Miner
+Super Battle Golf
+Fortnite
+Big Walk
+BOMBANANA!
+Chained Together
+Dinkum
+Escape Simulator
+Golf It
+Green Hell
+Grocery Store Simulator
+I Will Eat You
+Instant Dungeon
+Never Split the Party
+Rust
+Slappyball
+Slapshot: Rebound
+Sunkenland
+Titanfall
+World of Soccer
+Fall Guys
+We were here
+How to fish
+Gamble with your friends
+Colonist
+bonk.io
+Geoguessr
+Bobble League
+Flappy Golf
+Stickman Golf
+Big Win
+Tap Sports Baseball
+NYT
+Flick home run
+
+NEEDS REVIEW
+Avatar Drop [2011] - Xbox Live Indie Game; details uncertain
+Avatar Warfare [2011] - Xbox Live Indie Game; details uncertain
+ApocZ [2011] - Xbox Live Indie Game
+Castle Miner Z [2011] - Xbox Live Indie Game
+Total Miner Forge [2013] - Xbox Live Indie Game
+Hidden in Plain Sight [2011] - Xbox Live Indie Game
+Worms [2007] - Assumed the 2007 Xbox Live Arcade Worms; series is from 1995
+MLB the Show [2006] - Series; year is the first MLB The Show (2006)
+NBA 2K [1999] - Series; year is the first NBA 2K (1999)
+Madden [1988] - Series; year is the first John Madden Football (1988)
+Doritos Crash Course [2009]
+Speed runners [2016] - SpeedRunners; Early Access began 2013
+Super amazing wagon adventure [2012]
+Murder Miner [2013] - Xbox Live Indie Game
+Super Battle Golf [2025]
+Big Walk [2025] - Assumed "The Big Walk"
+BOMBANANA! [2024]
+Chained Together [2024]
+Dinkum [2022] - Early Access year
+Escape Simulator [2021]
+Gang Beasts [2017] - Early Access began 2014
+Golf It [2017] - Golf It!
+Golf With Your Friends [2020] - Full release year
+Green Hell [2019] - Full release year
+Grocery Store Simulator [2025]
+I Will Eat You [2025]
+Instant Dungeon [2023] - Instant Dungeon!
+Never Split the Party [2024]
+Pit People [2018]
+Rogue Heroes Ruins of Tasos [2021]
+Slappyball [2022]
+Slapshot: Rebound [2023]
+Splitgate [2019] - Assumed original Splitgate
+Sunkenland [2023]
+Super Animal Royale [2019]
+Timberbone [2021] - Assumed Timberborn (typo). Early Access year
+Unrailed [2019] - Unrailed!
+World of Soccer [unknown] - Could not identify this game
+Quiplash/Jackbox [2015] - Quiplash (The Jackbox Party Pack 2)
+Vintage Story [2016]
+We were here [2017] - Series; assumed the first game
+How to fish [unknown] - Could not identify this game
+Gamble with your friends [2025]
+Colonist [2017] - colonist.io
+Town of Salem [2014]
+slither.io [2016]
+bonk.io [2017]
+Geoguessr [2013]
+Bobble League [unknown] - Could not identify this game
+Gartic Phone [2020]
+Mario Party [2007-05-29] - Assumed Mario Party 8 (Wii has 8 and 9)
+Lego Star Wars Sequels [2011-03-22] - Assumed LEGO Star Wars III: The Clone Wars
+Overcooked [2016-08-03] - Original is on Wii U, not Wii
+Zombie Tsunami [2013]
+Flappy Golf [2014]
+Stickman Golf [2015]
+Madden Mobile [2014]
+Big Win [unknown] - Could not identify this game (Big Win Sports?)
+Tap Sports Baseball [2015]
+Game Pigeon [2016-09-13] - iMessage games app (launched with iOS 10)
+NYT [unknown] - NYT Games app; launch date unknown
+Flick home run [unknown] - Flick Home Run!; date unknown

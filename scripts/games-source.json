@@ -1,0 +1,1754 @@
+[
+ {
+  "id": "avatar-drop",
+  "title": "Avatar Drop",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2011",
+  "genre": "Puzzle",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game; details uncertain",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "avatar-warfare",
+  "title": "Avatar Warfare",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2011",
+  "genre": "Shooter",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game; details uncertain",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "apocz",
+  "title": "ApocZ",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2011",
+  "genre": "Survival",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "castle-miner-z",
+  "title": "Castle Miner Z",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2011",
+  "genre": "Sandbox",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "total-miner-forge",
+  "title": "Total Miner Forge",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2013",
+  "genre": "Sandbox",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "spelunky",
+  "title": "Spelunky",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "PC"
+  ],
+  "releaseDate": "2012-07-04",
+  "genre": "Platformer",
+  "needsReview": false,
+  "note": "XBLA release date",
+  "imageFile": null,
+  "wiki": "Spelunky"
+ },
+ {
+  "id": "hidden-in-plain-sight",
+  "title": "Hidden in Plain Sight",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2011",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "minecraft",
+  "title": "Minecraft",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox 360",
+   "PS3",
+   "Mobile"
+  ],
+  "releaseDate": "2011-11-18",
+  "genre": "Sandbox",
+  "needsReview": false,
+  "note": "Full release date",
+  "imageFile": null,
+  "wiki": "Minecraft"
+ },
+ {
+  "id": "pvz",
+  "title": "PVZ",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox 360",
+   "PS3",
+   "Mobile"
+  ],
+  "releaseDate": "2009-05-05",
+  "genre": "Tower Defense",
+  "needsReview": false,
+  "note": "Plants vs. Zombies",
+  "imageFile": null,
+  "wiki": "Plants vs. Zombies"
+ },
+ {
+  "id": "pvz-garden-warfare",
+  "title": "PVZ Garden Warfare",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "Xbox One",
+   "PC"
+  ],
+  "releaseDate": "2014-02-25",
+  "genre": "Shooter",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Plants vs. Zombies: Garden Warfare"
+ },
+ {
+  "id": "cod-advanced-warfare",
+  "title": "COD Advanced Warfare",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PS4",
+   "Xbox One",
+   "PC"
+  ],
+  "releaseDate": "2014-11-04",
+  "genre": "Shooter",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Call of Duty: Advanced Warfare"
+ },
+ {
+  "id": "cod-bo3",
+  "title": "COD BO3",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PS4",
+   "Xbox One",
+   "PC"
+  ],
+  "releaseDate": "2015-11-06",
+  "genre": "Shooter",
+  "needsReview": false,
+  "note": "Call of Duty: Black Ops III",
+  "imageFile": null,
+  "wiki": "Call of Duty: Black Ops III"
+ },
+ {
+  "id": "gotham-city-imposters",
+  "title": "Gotham City Imposters",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "PS3",
+   "PC"
+  ],
+  "releaseDate": "2012-02-07",
+  "genre": "Shooter",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Gotham City Imposters"
+ },
+ {
+  "id": "forza-horizon",
+  "title": "Forza Horizon",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2012-10-23",
+  "genre": "Racing",
+  "needsReview": false,
+  "note": "Assumed the first Forza Horizon",
+  "imageFile": null,
+  "wiki": "Forza Horizon"
+ },
+ {
+  "id": "kinect-sports",
+  "title": "Kinect Sports",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2010-11-04",
+  "genre": "Sports",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Kinect Sports"
+ },
+ {
+  "id": "kinect-adventures",
+  "title": "Kinect Adventures",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2010-11-04",
+  "genre": "Party",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Kinect Adventures!"
+ },
+ {
+  "id": "goat-simulator",
+  "title": "Goat Simulator",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox 360",
+   "PS4"
+  ],
+  "releaseDate": "2014-04-01",
+  "genre": "Sandbox",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Goat Simulator"
+ },
+ {
+  "id": "worms",
+  "title": "Worms",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "PS3",
+   "PC"
+  ],
+  "releaseDate": "2007",
+  "genre": "Strategy",
+  "needsReview": true,
+  "note": "Assumed the 2007 Xbox Live Arcade Worms; series is from 1995",
+  "imageFile": null,
+  "wiki": "Worms (series)"
+ },
+ {
+  "id": "battleblock-theater",
+  "title": "Battleblock Theater",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "PC"
+  ],
+  "releaseDate": "2013-04-03",
+  "genre": "Platformer",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "BattleBlock Theater"
+ },
+ {
+  "id": "castle-crashers",
+  "title": "Castle Crashers",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360",
+   "PC",
+   "PS3"
+  ],
+  "releaseDate": "2008-08-27",
+  "genre": "Beat em up",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Castle Crashers"
+ },
+ {
+  "id": "motorcross-madness",
+  "title": "Motorcross Madness",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2013-04-24",
+  "genre": "Racing",
+  "needsReview": false,
+  "note": "Motocross Madness (2013)",
+  "imageFile": null,
+  "wiki": "Motocross Madness (2013 video game)"
+ },
+ {
+  "id": "mlb-the-show",
+  "title": "MLB the Show",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PlayStation"
+  ],
+  "releaseDate": "2006",
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Series; year is the first MLB The Show (2006)",
+  "imageFile": null,
+  "wiki": "MLB The Show"
+ },
+ {
+  "id": "nba-2k",
+  "title": "NBA 2K",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PlayStation",
+   "Xbox"
+  ],
+  "releaseDate": "1999",
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Series; year is the first NBA 2K (1999)",
+  "imageFile": null,
+  "wiki": "NBA 2K"
+ },
+ {
+  "id": "madden",
+  "title": "Madden",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PlayStation",
+   "Xbox"
+  ],
+  "releaseDate": "1988",
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Series; year is the first John Madden Football (1988)",
+  "imageFile": null,
+  "wiki": "Madden NFL"
+ },
+ {
+  "id": "doritos-crash-course",
+  "title": "Doritos Crash Course",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2009",
+  "genre": "Racing",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Doritos Crash Course"
+ },
+ {
+  "id": "peggle",
+  "title": "Peggle",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox 360",
+   "PS3"
+  ],
+  "releaseDate": "2007-02-27",
+  "genre": "Puzzle",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Peggle"
+ },
+ {
+  "id": "speed-runners",
+  "title": "Speed runners",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox One",
+   "PS4"
+  ],
+  "releaseDate": "2016",
+  "genre": "Platformer",
+  "needsReview": true,
+  "note": "SpeedRunners; Early Access began 2013",
+  "imageFile": null,
+  "wiki": "SpeedRunners"
+ },
+ {
+  "id": "super-amazing-wagon-adventure",
+  "title": "Super amazing wagon adventure",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2012",
+  "genre": "Adventure",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Super Amazing Wagon Adventure"
+ },
+ {
+  "id": "monaco",
+  "title": "Monaco",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "PC",
+   "Xbox 360"
+  ],
+  "releaseDate": "2013-04-24",
+  "genre": "Stealth",
+  "needsReview": false,
+  "note": "Monaco: What's Yours Is Mine",
+  "imageFile": null,
+  "wiki": "Monaco: What's Yours Is Mine"
+ },
+ {
+  "id": "murder-miner",
+  "title": "Murder Miner",
+  "playedOn": "Xbox/PS",
+  "platforms": [
+   "Xbox 360"
+  ],
+  "releaseDate": "2013",
+  "genre": "Sandbox",
+  "needsReview": true,
+  "note": "Xbox Live Indie Game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "counter-strike",
+  "title": "Counter Strike",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2012-08-21",
+  "genre": "Shooter",
+  "needsReview": false,
+  "note": "Assumed CS:GO (CS 1.6 is 2000, CS2 is 2023)",
+  "imageFile": null,
+  "wiki": "Counter-Strike: Global Offensive"
+ },
+ {
+  "id": "raft",
+  "title": "Raft",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2022-06-20",
+  "genre": "Survival",
+  "needsReview": false,
+  "note": "1.0 release; Early Access 2018",
+  "imageFile": null,
+  "wiki": "Raft (video game)"
+ },
+ {
+  "id": "stardew-valley",
+  "title": "Stardew Valley",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2016-02-26",
+  "genre": "Simulation",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Stardew Valley"
+ },
+ {
+  "id": "super-battle-golf",
+  "title": "Super Battle Golf",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "terraria",
+  "title": "Terraria",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2011-05-16",
+  "genre": "Sandbox",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Terraria"
+ },
+ {
+  "id": "valheim",
+  "title": "Valheim",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2021-02-02",
+  "genre": "Survival",
+  "needsReview": false,
+  "note": "Early Access date",
+  "imageFile": null,
+  "wiki": "Valheim"
+ },
+ {
+  "id": "fortnite",
+  "title": "Fortnite",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2017-07-25",
+  "genre": "Battle Royale",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Fortnite"
+ },
+ {
+  "id": "factorio",
+  "title": "Factorio",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2020-08-14",
+  "genre": "Simulation",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Factorio"
+ },
+ {
+  "id": "ark-survival",
+  "title": "Ark Survival",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2017-08-29",
+  "genre": "Survival",
+  "needsReview": false,
+  "note": "ARK: Survival Evolved 1.0 release",
+  "imageFile": null,
+  "wiki": "Ark: Survival Evolved"
+ },
+ {
+  "id": "big-walk",
+  "title": "Big Walk",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025",
+  "genre": "Adventure",
+  "needsReview": true,
+  "note": "Assumed \"The Big Walk\"",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "bombanana",
+  "title": "BOMBANANA!",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2024",
+  "genre": "Party",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "chained-together",
+  "title": "Chained Together",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2024",
+  "genre": "Platformer",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "cities-skylines",
+  "title": "Cities Skylines",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2015-03-10",
+  "genre": "City Builder",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Cities: Skylines"
+ },
+ {
+  "id": "cities-skylines-ii",
+  "title": "Cities Skylines II",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2023-10-24",
+  "genre": "City Builder",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Cities: Skylines II"
+ },
+ {
+  "id": "deep-rock-galactic",
+  "title": "Deep Rock Galactic",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2020-05-13",
+  "genre": "Shooter",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Deep Rock Galactic"
+ },
+ {
+  "id": "dinkum",
+  "title": "Dinkum",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2022",
+  "genre": "Simulation",
+  "needsReview": true,
+  "note": "Early Access year",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "don-t-starve-together",
+  "title": "Don't Starve Together",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2016-04-21",
+  "genre": "Survival",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Don't Starve"
+ },
+ {
+  "id": "escape-simulator",
+  "title": "Escape Simulator",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2021",
+  "genre": "Puzzle",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "the-escapists",
+  "title": "The Escapists",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2015-02-13",
+  "genre": "Strategy",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "The Escapists"
+ },
+ {
+  "id": "gang-beasts",
+  "title": "Gang Beasts",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2017",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Early Access began 2014",
+  "imageFile": null,
+  "wiki": "Gang Beasts"
+ },
+ {
+  "id": "garry-s-mod",
+  "title": "Garry's Mod",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2006-11-29",
+  "genre": "Sandbox",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Garry's Mod"
+ },
+ {
+  "id": "golf-it",
+  "title": "Golf It",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2017",
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Golf It!",
+  "imageFile": null,
+  "wiki": "Golf It!"
+ },
+ {
+  "id": "golf-with-your-friends",
+  "title": "Golf With Your Friends",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2020",
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Full release year",
+  "imageFile": null,
+  "wiki": "Golf with Your Friends"
+ },
+ {
+  "id": "green-hell",
+  "title": "Green Hell",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2019",
+  "genre": "Survival",
+  "needsReview": true,
+  "note": "Full release year",
+  "imageFile": null,
+  "wiki": "Green Hell"
+ },
+ {
+  "id": "grocery-store-simulator",
+  "title": "Grocery Store Simulator",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025",
+  "genre": "Simulation",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "rocket-league",
+  "title": "Rocket League",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2015-07-07",
+  "genre": "Sports",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Rocket League"
+ },
+ {
+  "id": "i-will-eat-you",
+  "title": "I Will Eat You",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025",
+  "genre": "Horror",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "instant-dungeon",
+  "title": "Instant Dungeon",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2023",
+  "genre": "Action RPG",
+  "needsReview": true,
+  "note": "Instant Dungeon!",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "payday-2",
+  "title": "Payday 2",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2013-08-13",
+  "genre": "Shooter",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Payday 2"
+ },
+ {
+  "id": "lethal-company",
+  "title": "Lethal Company",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2023-10-23",
+  "genre": "Horror",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Lethal Company"
+ },
+ {
+  "id": "never-split-the-party",
+  "title": "Never Split the Party",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2024",
+  "genre": "Strategy",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "peak",
+  "title": "PEAK",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025-06-16",
+  "genre": "Adventure",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Peak (video game)"
+ },
+ {
+  "id": "pit-people",
+  "title": "Pit People",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox One"
+  ],
+  "releaseDate": "2018",
+  "genre": "Strategy",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Pit People"
+ },
+ {
+  "id": "plateup",
+  "title": "PlateUp!",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2022-08-04",
+  "genre": "Simulation",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "PlateUp!"
+ },
+ {
+  "id": "portal-2",
+  "title": "Portal 2",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2011-04-19",
+  "genre": "Puzzle",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Portal 2"
+ },
+ {
+  "id": "risk-of-rain-2",
+  "title": "Risk of Rain 2",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2020-08-11",
+  "genre": "Roguelike",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Risk of Rain 2"
+ },
+ {
+  "id": "rogue-heroes-ruins-of-tasos",
+  "title": "Rogue Heroes Ruins of Tasos",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2021",
+  "genre": "Action RPG",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Rogue Heroes: Ruins of Tasos"
+ },
+ {
+  "id": "rust",
+  "title": "Rust",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2018-02-08",
+  "genre": "Survival",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Rust (video game)"
+ },
+ {
+  "id": "sea-of-thieves",
+  "title": "Sea of Thieves",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox One"
+  ],
+  "releaseDate": "2018-03-20",
+  "genre": "Adventure",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Sea of Thieves"
+ },
+ {
+  "id": "slappyball",
+  "title": "Slappyball",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2022",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "slapshot-rebound",
+  "title": "Slapshot: Rebound",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2023",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "splitgate",
+  "title": "Splitgate",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2019",
+  "genre": "Shooter",
+  "needsReview": true,
+  "note": "Assumed original Splitgate",
+  "imageFile": null,
+  "wiki": "Splitgate"
+ },
+ {
+  "id": "starbound",
+  "title": "Starbound",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2016-07-22",
+  "genre": "Sandbox",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Starbound"
+ },
+ {
+  "id": "streets-of-rogue",
+  "title": "Streets of Rogue",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2019-07-12",
+  "genre": "Roguelike",
+  "needsReview": false,
+  "note": "1.0 release",
+  "imageFile": null,
+  "wiki": "Streets of Rogue"
+ },
+ {
+  "id": "sunkenland",
+  "title": "Sunkenland",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2023",
+  "genre": "Survival",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "super-animal-royale",
+  "title": "Super Animal Royale",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2019",
+  "genre": "Battle Royale",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Super Animal Royale"
+ },
+ {
+  "id": "timberbone",
+  "title": "Timberbone",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2021",
+  "genre": "City Builder",
+  "needsReview": true,
+  "note": "Assumed Timberborn (typo). Early Access year",
+  "imageFile": null,
+  "wiki": "Timberborn"
+ },
+ {
+  "id": "titanfall",
+  "title": "Titanfall",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox 360",
+   "Xbox One"
+  ],
+  "releaseDate": "2014-03-11",
+  "genre": "Shooter",
+  "needsReview": false,
+  "note": "Assumed Titanfall 1 (not 2)",
+  "imageFile": null,
+  "wiki": "Titanfall"
+ },
+ {
+  "id": "rainbow-six-siege",
+  "title": "Rainbow Six Siege",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2015-12-01",
+  "genre": "Shooter",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Tom Clancy's Rainbow Six Siege"
+ },
+ {
+  "id": "unrailed",
+  "title": "Unrailed",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2019",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Unrailed!",
+  "imageFile": null,
+  "wiki": "Unrailed!"
+ },
+ {
+  "id": "world-of-soccer",
+  "title": "World of Soccer",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": null,
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Could not identify this game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "quiplash-jackbox",
+  "title": "Quiplash/Jackbox",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2015",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Quiplash (The Jackbox Party Pack 2)",
+  "imageFile": null,
+  "wiki": "Quiplash"
+ },
+ {
+  "id": "vintage-story",
+  "title": "Vintage Story",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2016",
+  "genre": "Survival",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Vintage Story"
+ },
+ {
+  "id": "gta-5",
+  "title": "GTA 5",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox",
+   "PlayStation"
+  ],
+  "releaseDate": "2013-09-17",
+  "genre": "Action",
+  "needsReview": false,
+  "note": "Console release date; PC 2015",
+  "imageFile": null,
+  "wiki": "Grand Theft Auto V"
+ },
+ {
+  "id": "balatro",
+  "title": "Balatro",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2024-02-20",
+  "genre": "Card",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Balatro"
+ },
+ {
+  "id": "fall-guys",
+  "title": "Fall Guys",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "PlayStation"
+  ],
+  "releaseDate": "2020-08-04",
+  "genre": "Battle Royale",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Fall Guys"
+ },
+ {
+  "id": "it-takes-two",
+  "title": "It Takes Two",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox",
+   "PlayStation"
+  ],
+  "releaseDate": "2021-03-26",
+  "genre": "Platformer",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "It Takes Two (video game)"
+ },
+ {
+  "id": "we-were-here",
+  "title": "We were here",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2017",
+  "genre": "Puzzle",
+  "needsReview": true,
+  "note": "Series; assumed the first game",
+  "imageFile": null,
+  "wiki": "We Were Here (video game)"
+ },
+ {
+  "id": "how-to-fish",
+  "title": "How to fish",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": null,
+  "genre": "Simulation",
+  "needsReview": true,
+  "note": "Could not identify this game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "gamble-with-your-friends",
+  "title": "Gamble with your friends",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2025",
+  "genre": "Party",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "pal-world",
+  "title": "Pal World",
+  "playedOn": "PC",
+  "platforms": [
+   "PC"
+  ],
+  "releaseDate": "2024-01-19",
+  "genre": "Survival",
+  "needsReview": false,
+  "note": "Early Access date",
+  "imageFile": null,
+  "wiki": "Palworld"
+ },
+ {
+  "id": "battlefront",
+  "title": "Battlefront",
+  "playedOn": "PC",
+  "platforms": [
+   "PC",
+   "Xbox One",
+   "PS4"
+  ],
+  "releaseDate": "2015-11-17",
+  "genre": "Shooter",
+  "needsReview": false,
+  "note": "Assumed 2015 (2017 game is Battlefront II)",
+  "imageFile": null,
+  "wiki": "Star Wars Battlefront (2015 video game)"
+ },
+ {
+  "id": "colonist",
+  "title": "Colonist",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2017",
+  "genre": "Strategy",
+  "needsReview": true,
+  "note": "colonist.io",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "town-of-salem",
+  "title": "Town of Salem",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2014",
+  "genre": "Strategy",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Town of Salem"
+ },
+ {
+  "id": "slither-io",
+  "title": "slither.io",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2016",
+  "genre": "Arcade",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Slither.io"
+ },
+ {
+  "id": "bonk-io",
+  "title": "bonk.io",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2017",
+  "genre": "Arcade",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "geoguessr",
+  "title": "Geoguessr",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2013",
+  "genre": "Puzzle",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "GeoGuessr"
+ },
+ {
+  "id": "bobble-league",
+  "title": "Bobble League",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": null,
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Could not identify this game",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "gartic-phone",
+  "title": "Gartic Phone",
+  "playedOn": "Web",
+  "platforms": [
+   "Web"
+  ],
+  "releaseDate": "2020",
+  "genre": "Party",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Gartic Phone"
+ },
+ {
+  "id": "sports",
+  "title": "Sports",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2006-11-19",
+  "genre": "Sports",
+  "needsReview": false,
+  "note": "Wii Sports",
+  "imageFile": null,
+  "wiki": "Wii Sports"
+ },
+ {
+  "id": "mario-kart",
+  "title": "Mario Kart",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2008-04-10",
+  "genre": "Racing",
+  "needsReview": false,
+  "note": "Mario Kart Wii",
+  "imageFile": null,
+  "wiki": "Mario Kart Wii"
+ },
+ {
+  "id": "mario-party",
+  "title": "Mario Party",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2007-05-29",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Assumed Mario Party 8 (Wii has 8 and 9)",
+  "imageFile": null,
+  "wiki": "Mario Party 8"
+ },
+ {
+  "id": "super-smash",
+  "title": "Super Smash",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2008-01-31",
+  "genre": "Fighting",
+  "needsReview": false,
+  "note": "Super Smash Bros. Brawl",
+  "imageFile": null,
+  "wiki": "Super Smash Bros. Brawl"
+ },
+ {
+  "id": "sports-resort",
+  "title": "Sports Resort",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2009-06-25",
+  "genre": "Sports",
+  "needsReview": false,
+  "note": "Wii Sports Resort",
+  "imageFile": null,
+  "wiki": "Wii Sports Resort"
+ },
+ {
+  "id": "fit",
+  "title": "Fit",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2007-12-01",
+  "genre": "Fitness",
+  "needsReview": false,
+  "note": "Wii Fit (Japan date)",
+  "imageFile": null,
+  "wiki": "Wii Fit"
+ },
+ {
+  "id": "just-dance",
+  "title": "Just Dance",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2009-11-17",
+  "genre": "Rhythm",
+  "needsReview": false,
+  "note": "Just Dance (2009)",
+  "imageFile": null,
+  "wiki": "Just Dance (video game)"
+ },
+ {
+  "id": "play",
+  "title": "Play",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2006-12-02",
+  "genre": "Party",
+  "needsReview": false,
+  "note": "Wii Play (Japan date)",
+  "imageFile": null,
+  "wiki": "Wii Play"
+ },
+ {
+  "id": "lego-star-wars",
+  "title": "Lego Star Wars",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2007-11-06",
+  "genre": "Action Adventure",
+  "needsReview": false,
+  "note": "Assumed The Complete Saga",
+  "imageFile": null,
+  "wiki": "Lego Star Wars: The Complete Saga"
+ },
+ {
+  "id": "lego-star-wars-sequels",
+  "title": "Lego Star Wars Sequels",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2011-03-22",
+  "genre": "Action Adventure",
+  "needsReview": true,
+  "note": "Assumed LEGO Star Wars III: The Clone Wars",
+  "imageFile": null,
+  "wiki": "Lego Star Wars III: The Clone Wars"
+ },
+ {
+  "id": "lego-indiana-jones",
+  "title": "Lego Indiana Jones",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii"
+  ],
+  "releaseDate": "2008-06-03",
+  "genre": "Action Adventure",
+  "needsReview": false,
+  "note": "The Original Adventures",
+  "imageFile": null,
+  "wiki": "Lego Indiana Jones: The Original Adventures"
+ },
+ {
+  "id": "overcooked",
+  "title": "Overcooked",
+  "playedOn": "Wii",
+  "platforms": [
+   "Wii U",
+   "PC",
+   "Switch",
+   "PS4",
+   "Xbox One"
+  ],
+  "releaseDate": "2016-08-03",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "Original is on Wii U, not Wii",
+  "imageFile": null,
+  "wiki": "Overcooked"
+ },
+ {
+  "id": "among-us",
+  "title": "Among us",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile",
+   "PC"
+  ],
+  "releaseDate": "2018-06-15",
+  "genre": "Party",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Among Us"
+ },
+ {
+  "id": "zombie-tsunami",
+  "title": "Zombie Tsunami",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2013",
+  "genre": "Arcade",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Zombie Tsunami"
+ },
+ {
+  "id": "clash-royale",
+  "title": "Clash Royale",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2016-03-02",
+  "genre": "Strategy",
+  "needsReview": false,
+  "note": "Global release",
+  "imageFile": null,
+  "wiki": "Clash Royale"
+ },
+ {
+  "id": "clash-of-clans",
+  "title": "Clash of Clans",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2012-08-02",
+  "genre": "Strategy",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Clash of Clans"
+ },
+ {
+  "id": "boom-beach",
+  "title": "Boom Beach",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2014-03-26",
+  "genre": "Strategy",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Boom Beach"
+ },
+ {
+  "id": "flappy-golf",
+  "title": "Flappy Golf",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2014",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "stickman-golf",
+  "title": "Stickman Golf",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2015",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "flappy-bird",
+  "title": "Flappy Bird",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2013-05-24",
+  "genre": "Arcade",
+  "needsReview": false,
+  "imageFile": null,
+  "wiki": "Flappy Bird"
+ },
+ {
+  "id": "btd",
+  "title": "BTD",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile",
+   "PC"
+  ],
+  "releaseDate": "2018-06-13",
+  "genre": "Tower Defense",
+  "needsReview": false,
+  "note": "Assumed Bloons TD 6",
+  "imageFile": null,
+  "wiki": "Bloons TD 6"
+ },
+ {
+  "id": "madden-mobile",
+  "title": "Madden Mobile",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2014",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": "Madden NFL Mobile"
+ },
+ {
+  "id": "big-win",
+  "title": "Big Win",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": null,
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Could not identify this game (Big Win Sports?)",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "tap-sports-baseball",
+  "title": "Tap Sports Baseball",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": "2015",
+  "genre": "Sports",
+  "needsReview": true,
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "game-pigeon",
+  "title": "Game Pigeon",
+  "playedOn": "Mobile",
+  "platforms": [
+   "iOS (iMessage)"
+  ],
+  "releaseDate": "2016-09-13",
+  "genre": "Party",
+  "needsReview": true,
+  "note": "iMessage games app (launched with iOS 10)",
+  "imageFile": null,
+  "wiki": "GamePigeon"
+ },
+ {
+  "id": "nyt",
+  "title": "NYT",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": null,
+  "genre": "Puzzle",
+  "needsReview": true,
+  "note": "NYT Games app; launch date unknown",
+  "imageFile": null,
+  "wiki": null
+ },
+ {
+  "id": "flick-home-run",
+  "title": "Flick home run",
+  "playedOn": "Mobile",
+  "platforms": [
+   "Mobile"
+  ],
+  "releaseDate": null,
+  "genre": "Sports",
+  "needsReview": true,
+  "note": "Flick Home Run!; date unknown",
+  "imageFile": null,
+  "wiki": null
+ }
+]
