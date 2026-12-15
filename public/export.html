@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Export saved rankings</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f6f8; --fg: #1a1a1f; --muted: #5f5f6b; --card: #fff; --line: #d9d9e0; --accent: #3b5bdb; --warn-bg: #fff4e5; --warn-fg: #7a4500; --ok-bg: #e9f7ef; --ok-fg: #145a32; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121216; --fg: #ececf1; --muted: #a0a0ad; --card: #1c1c22; --line: #33333d; --accent: #7c95ff; --warn-bg: #3a2a10; --warn-fg: #ffd59a; --ok-bg: #12301f; --ok-fg: #a6e9c0; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 16px 48px; }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 16px 0; }
+  .help li { margin-bottom: 6px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 12px; }
+  .stat { flex: 1 1 140px; }
+  .stat b { display: block; font-size: 1.6rem; }
+  .stat span { color: var(--muted); font-size: .9rem; }
+  .msg { border-radius: 10px; padding: 12px 14px; margin: 12px 0; display: none; }
+  .msg.show { display: block; }
+  .warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .ok { background: var(--ok-bg); color: var(--ok-fg); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  button { flex: 1 1 200px; min-height: 48px; font: inherit; font-weight: 600; border-radius: 10px; border: 1px solid var(--accent); cursor: pointer; padding: 10px 16px; }
+  .primary { background: var(--accent); color: #fff; }
+  .secondary { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  textarea { width: 100%; min-height: 320px; font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; resize: vertical; }
+  .keys { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85rem; word-break: break-all; color: var(--muted); }
+  small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Export your saved rankings</h1>
+  <p>This page makes a backup copy of everything the rankings app saved in this browser. It only <strong>reads</strong> your data and never changes or deletes anything.</p>
+
+  <div class="card help">
+    <strong>How to use it</strong>
+    <ol>
+      <li>Open this page on the <strong>same device and in the same browser</strong> you used for the rankings app (for example, Safari on your phone).</li>
+      <li>Press <strong>Download as JSON</strong> to save a backup file. If nothing downloads, press <strong>Copy to clipboard</strong> and paste the text into an email or note to yourself.</li>
+      <li>Send that file or text to whoever asked for it. Nothing is uploaded anywhere by this page.</li>
+    </ol>
+  </div>
+
+  <div id="empty" class="msg warn" role="alert">
+    <strong>No saved data found.</strong> This browser has nothing saved for this website. You may be on a different browser or device, in a private/incognito window, or on a different web address from the one you used for the app. Try opening this page in the exact browser where you made your rankings.
+  </div>
+  <div id="error" class="msg warn" role="alert"></div>
+  <div id="status" class="msg ok" role="status" aria-live="polite"></div>
+
+  <div class="card">
+    <div class="stats">
+      <div class="stat"><b id="count">–</b><span>saved items</span></div>
+      <div class="stat"><b id="size">–</b><span>total size</span></div>
+    </div>
+    <p class="keys" id="keylist"></p>
+    <div class="buttons">
+      <button id="download" class="primary" type="button">Download as JSON</button>
+      <button id="copy" class="secondary" type="button">Copy to clipboard</button>
+    </div>
+    <label for="out"><small>Full contents (read-only):</small></label>
+    <textarea id="out" readonly spellcheck="false" autocomplete="off"></textarea>
+    <p><small>Each value appears exactly as the app stored it, as text, so it can be restored without changes.</small></p>
+  </div>
+</main>
+<script>
+(function () {
+  'use strict';
+  // READ-ONLY: this script only calls localStorage.length, .key() and .getItem().
+  var $ = function (id) { return document.getElementById(id); };
+  var out = $('out');
+
+  function show(id, text) { var el = $(id); if (text != null) el.textContent = text; el.classList.add('show'); }
+  function hide(id) { $(id).classList.remove('show'); }
+  function fmtBytes(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1024 / 1024).toFixed(2) + ' MB';
+  }
+
+  var data = {}, keys = [], bytes = 0;
+  try {
+    var ls = window.localStorage;
+    for (var i = 0; i < ls.length; i++) keys.push(ls.key(i));
+    keys.sort();
+    keys.forEach(function (k) {
+      var v = ls.getItem(k);
+      data[k] = v;
+      bytes += (k.length + (v ? v.length : 0)) * 2; // UTF-16, as browsers count it
+    });
+  } catch (e) {
+    show('error', 'This browser blocked access to saved data (' + (e && e.message ? e.message : e) + '). Private/incognito mode or strict privacy settings can cause this.');
+  }
+
+  var payload = {
+    origin: location.origin,
+    page: location.href,
+    exportedAt: new Date().toISOString(),
+    userAgent: navigator.userAgent,
+    keyCount: keys.length,
+    approxBytes: bytes,
+    localStorage: data
+  };
+  var json = JSON.stringify(payload, null, 2);
+  out.value = json;
+  $('count').textContent = String(keys.length);
+  $('size').textContent = fmtBytes(bytes);
+  $('keylist').textContent = keys.length ? 'Keys: ' + keys.join(', ') : '';
+  if (!keys.length) {
+    show('empty');
+    $('download').disabled = true;
+    $('copy').disabled = true;
+  }
+
+  function legacyCopy() {
+    out.focus();
+    out.select();
+    out.setSelectionRange(0, out.value.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    return ok;
+  }
+  function copied(ok) {
+    hide('error');
+    if (ok) show('status', 'Copied. Paste it into an email or note to keep it safe.');
+    else show('error', 'Could not copy automatically. The text box is selected: press and hold (phone) or Ctrl/Cmd+C (laptop) to copy it.');
+  }
+  $('copy').addEventListener('click', function () {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(json).then(function () { copied(true); }, function () { copied(legacyCopy()); });
+    } else {
+      copied(legacyCopy());
+    }
+  });
+
+  $('download').addEventListener('click', function () {
+    var name = 'rankings-backup-' + new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-') + '.json';
+    try {
+      var blob = new Blob([json], { type: 'application/json' });
+      if (window.navigator && navigator.msSaveOrOpenBlob) { navigator.msSaveOrOpenBlob(blob, name); }
+      else {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url; a.download = name; a.rel = 'noopener';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+      }
+      hide('error');
+      show('status', 'Download started (' + name + '). If no file appeared, use "Copy to clipboard" instead.');
+    } catch (e) {
+      show('error', 'This browser blocked the download. Use "Copy to clipboard" instead.');
+      $('copy').focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>
